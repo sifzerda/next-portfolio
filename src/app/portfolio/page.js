@@ -15,14 +15,7 @@ export default function PortfolioPage() {
   const day = currentDateTime.getDate();
   const month = currentDateTime.getMonth() + 1;
   const year = currentDateTime.getFullYear();
-
-  const time = currentDateTime.toLocaleTimeString([], {
-    hour: "numeric",
-    minute: "2-digit",
-    hour12: true,
-  });
-
-  const timezone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const time = currentDateTime.toLocaleTimeString([], { hour: "numeric", minute: "2-digit", hour12: true });
 
   const apps = [
     //    {
@@ -34,6 +27,14 @@ export default function PortfolioPage() {
     //    },
 
     {
+      title: "Shifter",
+      description: "File converter and PDF editor, desktop downloadable built with Electron, bundled with Pandoc and Tesseract document editing tools.",
+      image: "/shifterPic.jpg",
+      link: "https://github.com/sifzerda/shifter/releases/latest",
+      tech: ["React", "Electron", "Zustand"],
+    },
+
+    {
       title: "Next Msg",
       description: "An online social chat/messenger app demo built with Next.js and Supabase.",
       image: "/msgPic.jpg",
@@ -43,7 +44,7 @@ export default function PortfolioPage() {
 
     {
       title: "Game of Life",
-      description: "Plays out simulations of John Conway's Game of Life. Frontend React + Node.js. Play/pause/reset timed simulation, alter group size and quantity.",
+      description: "Frontend site which plays out simulations of John Conway's Game of Life. Play/pause/reset timed simulation, alter group size and quantity.",
       image: "/gamePic.jpg",
       link: "https://game-of-life-49sl.vercel.app/",
       tech: ["React", "JavaScript", "Vercel"],
