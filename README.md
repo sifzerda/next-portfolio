@@ -84,3 +84,31 @@ Distributed under the MIT License. See LICENSE.txt for more information.
 ## 9. Project status
 
 This project is completed, but will be updated with new apps as they are created.
+
+
+
+
+
+
+
+removing the descriptions and tech badges from the individual project cards
+
+
+App	Type	Framework
+Shifter	File Converter	React
+Next Msg	Messaging App	Next.js
+Game of Life	Cellular Automaton	React
+Music Player	Audio Player	React
+Mini Golf	3D Sports Game	React
+Eight Ball Pool	3D Billiards Game	React
+Asteroids	Arcade Game	React
+Solitaire	Card Game	Next.js
+Minesweeper	Puzzle Game	Next.js
+Horror Map	Writing Guide	Next.js
+Fiction Map	Writing Guide	Next.js
+PWA Text Editor	Offline Text Editor	Express
+MVC Tech Blog	Technology Blog	Next.js
+Express Note Taker	Note Taking	Express
+Weather Dashboard	Weather Forecast	Vanilla JS
+Work Day Scheduler	Daily Planner	Vanilla JS
+Coding Quiz	Interactive Quiz	Vanilla JS
