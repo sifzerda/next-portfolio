@@ -74,7 +74,7 @@ export default function VirtualClassroomPage() {
     ${isMobile ? "w-full h-full" : "w-full max-w-5xl"}
     max-h-[calc(100vh-2rem)]
     border border-zinc-300
-    bg-[radial-gradient(circle_at_top_left,_rgba(26,75,207,1),_transparent_60%)]
+    bg-[radial-gradient(circle_at_top_left,rgba(26,75,207,1),transparent_60%)]
     rounded-sm
     overflow-y-auto
     overflow-x-hidden
@@ -82,7 +82,7 @@ export default function VirtualClassroomPage() {
   `}>
 
           {/* Header / Drag Handle */}
-          <div className="border-b border-zinc-500/40 bg-gradient-to-b from-[#ffffff] via-[#c0c8d6] to-[#9aa6b4] text-[10px] text-black">
+          <div className="border-b border-zinc-500/40 bg-linear-to-b from-[#ffffff] via-[#c0c8d6] to-[#9aa6b4] text-[10px] text-black">
 
             <div className="drag-handle flex items-center justify-between border-b border-zinc-500/30 cursor-move overflow-hidden">
               <div className="flex items-center gap-2 min-w-0 flex-1">
@@ -106,7 +106,7 @@ export default function VirtualClassroomPage() {
 
               </div>
 
-              <button onMouseDown={(e) => e.stopPropagation()} className="ml-4 h-[42px] w-[42px] shrink-0 hover:bg-[#ff4c4c] hover:border-[#ff4c4c] hover:text-white active:bg-[#cc3a3a] text-black text-lg font-bold flex items-center justify-center">
+              <button onMouseDown={(e) => e.stopPropagation()} className="ml-4 h-10.5 w-10.5 shrink-0 hover:bg-[#ff4c4c] hover:border-[#ff4c4c] hover:text-white active:bg-[#cc3a3a] text-black text-lg font-bold flex items-center justify-center">
                 ✕
               </button>
             </div>
@@ -126,7 +126,7 @@ export default function VirtualClassroomPage() {
                       </button>
 
                       {openMenu === menu && (
-                        <div className="absolute left-0 top-full z-50 mt-1 min-w-[140px] border border-zinc-500/40 bg-[#d7dde6] shadow-lg text-black">
+                        <div className="absolute left-0 top-full z-50 mt-1 min-w-35 border border-zinc-500/40 bg-[#d7dde6] shadow-lg text-black">
                           {items.map((item) => (
                             <button key={item} className="block w-full px-3 py-2 text-left text-[9px] uppercase tracking-wide hover:bg-[#b8c3d1]">
                               {item}
@@ -142,10 +142,10 @@ export default function VirtualClassroomPage() {
           </div>
 
           {/* Main Content */}
-          <div className="grid md:grid-cols-[1fr_220px] min-h-[600px] md:min-h-0">
+          <div className="grid md:grid-cols-[1fr_220px] min-h-150 md:min-h-0">
             {/* Left Section */}
             <div className="relative border-r border-zinc-300/60 p-6 md:p-8">
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(70,140,255,0.15),_transparent_55%)] pointer-events-none" />
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(70,140,255,0.15),transparent_55%)] pointer-events-none" />
               <div className="relative z-10 h-full flex flex-col justify-between">
 
                 <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-8">
@@ -201,7 +201,7 @@ export default function VirtualClassroomPage() {
 
             {/* Right Aside */}
 
-            <aside className="border border-zinc-300/60 bg-gradient-to-b from-[#08131f] via-[#1a4bcf] to-[#06111b] p-6 flex flex-col justify-between text-zinc-100 min-h-full">
+            <aside className="border border-zinc-300/60 bg-linear-to-b from-[#08131f] via-[#1a4bcf] to-[#06111b] p-6 flex flex-col justify-between text-zinc-100 min-h-full">
 
               {/* Top Section: Date & Time + Name */}
               <div className="flex flex-col gap-4">
@@ -220,7 +220,7 @@ export default function VirtualClassroomPage() {
                     <span className="text-[#39ff63] font-bold">{time}</span>
                   </div>
 
-                  <div className="text-right text-white text-[8px] w-full break-words">
+                  <div className="text-right text-white text-[8px] w-full wrap-break-word">
                     GMT {currentDateTime.getTimezoneOffset() <= 0 ? "+" : "-"}
                     {String(Math.floor(Math.abs(currentDateTime.getTimezoneOffset()) / 60)).padStart(2, "0")}
                     :
@@ -251,7 +251,7 @@ export default function VirtualClassroomPage() {
           </div>
 
           {/* Footer */}
-          <div className="border-t border-zinc-500/40 bg-gradient-to-b from-[#1b2633] via-[#111827] to-[#0a0f16] px-4 py-3">
+          <div className="border-t border-zinc-500/40 bg-linear-to-b from-[#1b2633] via-[#111827] to-[#0a0f16] px-4 py-3">
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-[10px] uppercase tracking-[0.2em] text-zinc-300">
 
               <div className="flex items-center gap-4">

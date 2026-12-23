@@ -6,7 +6,7 @@ import Link from "next/link";
 
 export default function Nav() {
     return (
-        <header className="sticky top-0 z-50 border-b border-zinc-500/40 bg-gradient-to-b from-[#1b2633] via-[#111827] to-[#0a0f16] text-zinc-300 uppercase tracking-[0.18em]">
+        <header className="sticky top-0 z-50 border-b border-zinc-500/40 bg-linear-to-b from-[#1b2633] via-[#111827] to-[#0a0f16] text-zinc-300 uppercase tracking-[0.18em]">
             {/* Navigation */}
             <nav className="flex items-center gap-1 px-3 h-11 border-t border-zinc-800/40" onMouseDown={(e) => e.stopPropagation()}>
 
