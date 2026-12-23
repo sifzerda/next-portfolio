@@ -1,3 +1,4 @@
+// src/app/layout.js
 
 import React from "react";
 import { Geist, Geist_Mono } from "next/font/google";
@@ -25,14 +26,14 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <body className={`min-h-screen bg-[#06111b]
-  bg-[radial-gradient(circle_at_top_left,_rgba(26,75,207,1),_transparent_30%)]
+  bg-[radial-gradient(circle_at_top_left,rgba(26,75,207,1),transparent_30%)]
   bg-no-repeat bg-cover bg-fixed overflow-x-hidden
 `}>
 
         <Nav />
-        
+
         {/* Main content */}
-        <main className="flex-grow">{children}</main>
+        <main className="grow">{children}</main>
 
         <Footer />
 
