@@ -95,16 +95,11 @@ export default function PortfolioPage() {
 
                     {/* ✅ SQUARE IMAGE */}
                     <div className="w-full aspect-square bg-black rounded-md mb-4 border border-zinc-300 p-0.5 flex items-center justify-center overflow-hidden">
-                      <img
-                        src={app.image}
-                        alt={app.title}
-                        className="w-full h-full object-contain transition duration-200 hover:brightness-50"
-                      />
+                      <img src={app.image} alt={app.title}
+                        className="w-full h-full object-contain transition duration-200 hover:brightness-50" />
                     </div>
 
-                    <h3 className="text-[#39ff63] font-bold text-lg uppercase mb-2">
-                      {app.title}
-                    </h3>
+                    <h3 className="text-[#39ff63] font-bold text-lg uppercase mb-2">{app.title}</h3>
 
                     <p className="text-zinc-200 text-sm mb-4">
                       {app.description}
@@ -117,13 +112,9 @@ export default function PortfolioPage() {
                         </span>
                       ))}
                     </div>
-                    <a
-                      href={app.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                    <a href={app.link} target="_blank" rel="noopener noreferrer"
                       onClick={(event) => event.stopPropagation()}
-                      className="mt-auto text-xs uppercase font-bold border border-[#39ff63] text-[#39ff63] py-2 text-center rounded hover:bg-[#39ff63] hover:text-black transition"
-                    >
+                      className="mt-auto text-xs uppercase font-bold border border-[#39ff63] text-[#39ff63] py-2 text-center rounded hover:bg-[#39ff63] hover:text-black transition">
                       Launch
                     </a>
 
